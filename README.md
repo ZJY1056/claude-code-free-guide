@@ -61,13 +61,13 @@ QClaw 是腾讯推出的 AI 智能助手桌面应用，帮你一键完成环境�
 > **"帮我在 D 盘下载 Claude Code"**
 
 <p align="center">
-  <img src="docs/images/qclaw-chat.png" alt="对QClaw说帮我下载Claude Code" width="600">
+  <img src="docs/images/Claude-Code-Free-Guide1.png" alt="对QClaw说帮我下载Claude Code" width="600">
 </p>
 
 QClaw 会自动帮你完成下载和安装。完成后会告诉你 Claude Code 已就绪。此时打开电脑power shell输入Qclaw给定的类似（& "D:\Claude Code\claude.cmd"）命令。会出现以下界面的情况，接下来需要我们继续配置。
 
 <p align="center">
-  <img src="docs/images/qclaw-done.png" alt="QClaw下载完成" width="600">
+  <img src="docs/images/Claude-Code-Free-Guide2.png" alt="QClaw下载完成" width="600">
 </p>
 
 ---
@@ -122,16 +122,13 @@ CCSwitch 是一个开源的路由工具，让 Claude Code 可以接入 DeepSeek 
 2. 注册/登录账号
 
 <p align="center">
-  <img src="docs/images/deepseek-register.png" alt="DeepSeek登录注册" width="600">
+  <img src="docs/images/Claude-Code-Free-Guide3.png" alt="创建DeepSeek APIkeys" width="600">
 </p>
 
 3. 进入 **API Keys** 页面
 4. 点击 **创建 API Key**
 5. ⚠️ **立即复制保存！** API Key 只显示一次，关闭后无法再次查看
 
-<p align="center">
-  <img src="docs/images/deepseek-apikey.png" alt="DeepSeek API Key" width="600">
-</p>
 
 ---
 
@@ -140,27 +137,49 @@ CCSwitch 是一个开源的路由工具，让 Claude Code 可以接入 DeepSeek 
 1. 打开 **CCSwitch**，点击右上角 **+** 号
 
 <p align="center">
-  <img src="docs/images/ccswitch-add.png" alt="添加供应商" width="600">
+  <img src="docs/images/Claude-Code-Free-Guide4.png" alt="添加供应商" width="600">
 </p>
 
 2. 选择 **DeepSeek** 作为供应商类型
 3. 粘贴你在上一步创建的 **API Key**
 4. 点击 **添加**
 5. 回到主界面，**启用** 刚创建的 DeepSeek 供应商
+6. 点击claude code桌面图标，打开路由器。
 
 <p align="center">
-  <img src="docs/images/ccswitch-enable.png" alt="启用供应商" width="600">
+  <img src="docs/images/Claude-Code-Free-Guide5.png" alt="添加供应商" width="600">
+</p>
+
+<p align="center">
+  <img src="docs/images/Claude-Code-Free-Guide6.png" alt="添加供应商" width="600">
 </p>
 
 配置完成后的供应商详情：
 
 <p align="center">
-  <img src="docs/images/ccswitch-config.png" alt="供应商配置详情" width="600">
+  <img src="docs/images/Claude-Code-Free-Guide7.png" alt="供应商配置详情" width="600">
 </p>
 
----
+<p align="center">
+  <img src="docs/images/Claude-Code-Free-Guide8.png" alt="供应商配置详情" width="600">
+</p>
 
-### ⑥ 初始化运行
+### ⑥ 配置环境变量
+
+为了让 Claude Code 更丝滑地使用 DeepSeek：
+
+1. 访问 [DeepSeek API 文档 - Agent 工具接入](https://api-docs.deepseek.com/zh-cn/)
+2. 找到对应你操作系统的环境变量配置命令
+3. 把你的 API Key 替换进去，粘贴到终端/powershell执行
+
+<p align="center">
+  <img src="docs/images/Claude-Code-Free-Guide9.png" alt="环境变量配置" width="600">
+</p>
+
+```powershell
+# Windows PowerShell 示例
+$env:DEEPSEEK_API_KEY="sk-your-api-key-here"
+```
 
 打开 PowerShell / 终端，运行以下命令：
 
@@ -172,19 +191,24 @@ CCSwitch 是一个开源的路由工具，让 Claude Code 可以接入 DeepSeek 
 claude
 ```
 
-首次运行会弹出浏览器登录 Anthropic 账号：
+一路**按 Enter** 走完初始化配置：
 
 <p align="center">
-  <img src="docs/images/claude-login.png" alt="Anthropic账号登录" width="600">
+  <img src="docs/images/Claude-Code-Free-Guide10.png" alt="初始化配置" width="600">
 </p>
-
-登录后进入终端界面：
 
 <p align="center">
-  <img src="docs/images/claude-welcome.png" alt="Claude Code 欢迎界面" width="600">
+  <img src="docs/images/Claude-Code-Free-Guide11.png" alt="初始化配置" width="600">
 </p>
 
-**按 Enter** 走完初始化配置。之后你就可以在终端里对 Claude Code 发号施令了：
+
+最后进入终端界面：
+
+<p align="center">
+  <img src="docs/images/Claude-Code-Free-Guide12.png" alt="Claude Code 欢迎界面" width="600">
+</p>
+
+之后你就可以在终端里对 Claude Code 发号施令了：
 
 ```bash
 # 试试这些
@@ -192,27 +216,6 @@ claude "帮我分析这个项目的代码结构"
 claude "给 auth 模块写单元测试"
 claude "修复 linter 报告的所有错误"
 ```
-
----
-
-## ✨ 进阶：配置环境变量（推荐）
-
-为了让 Claude Code 更丝滑地使用 DeepSeek：
-
-1. 访问 [DeepSeek API 文档 - Agent 工具接入](https://api-docs.deepseek.com/zh-cn/)
-2. 找到对应你操作系统的环境变量配置命令
-3. 把你的 API Key 替换进去，粘贴到终端执行
-
-<p align="center">
-  <img src="docs/images/env-config.png" alt="环境变量配置" width="600">
-</p>
-
-```powershell
-# Windows PowerShell 示例
-$env:DEEPSEEK_API_KEY="sk-your-api-key-here"
-```
-
-然后启动 Claude Code，一路 Enter 完成配置。
 
 ---
 
