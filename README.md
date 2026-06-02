@@ -64,7 +64,7 @@ QClaw 是腾讯推出的 AI 智能助手桌面应用，帮你一键完成环境�
   <img src="docs/images/qclaw-chat.png" alt="对QClaw说帮我下载Claude Code" width="600">
 </p>
 
-QClaw 会自动帮你完成下载和安装。完成后会告诉你 Claude Code 已就绪。
+QClaw 会自动帮你完成下载和安装。完成后会告诉你 Claude Code 已就绪。此时打开电脑power shell输入Qclaw给定的类似（& "D:\Claude Code\claude.cmd"）命令。会出现以下界面的情况，接下来需要我们继续配置。
 
 <p align="center">
   <img src="docs/images/qclaw-done.png" alt="QClaw下载完成" width="600">
