@@ -1,0 +1,14 @@
+﻿# OpenClaw workspace files - do not upload
+.openclaw/
+sessions/
+.consolidate-state.json
+AGENTS.md
+SOUL.md
+HEARTBEAT.md
+TOOLS.md
+USER.md
+IDENTITY.md
+MEMORY.md
+Untitled-1.md
+install-claude-code_2026-06-01.md
+README-Claude-Code-Free-Guide.md
